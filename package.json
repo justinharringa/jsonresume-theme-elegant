@@ -30,7 +30,6 @@
     "jsonresume-themeutils": "^1.4.3",
     "moment": "^2.20.1",
     "resume-schema": "0.0.15",
-    "tarball-extract": "0.0.3",
     "underscore": "^1.6.0"
   },
   "devDependencies": {
